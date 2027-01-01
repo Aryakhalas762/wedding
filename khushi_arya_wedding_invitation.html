@@ -36,7 +36,7 @@ body{font:17px/1.55 Marcellus,"Tiro Devanagari Hindi",Georgia,serif;color:var(--
 .hint{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 66px);text-align:center;pointer-events:none}
 .hint span{display:inline-block;padding:8px 18px;border-radius:99px;background:rgba(255,246,230,.92);border:1px solid rgba(168,116,42,.3);color:var(--rani);box-shadow:0 6px 20px rgba(75,18,48,.16);font-size:13.5px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .hint i{display:block;width:1px;height:18px;margin:6px auto 0;background:var(--rani);transform-origin:top;animation:drip 1.8s infinite}
-@keyframes drip{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+@keyframes drip{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(0);opacity:0}}
 .load{position:fixed;inset:0;z-index:9;display:grid;place-content:center;justify-items:center;gap:18px;background:var(--ivory);transition:opacity .9s,visibility .9s}
 .load.done{opacity:0;visibility:hidden}
 .load b{font:400 64px/1 "Imperial Script",cursive;color:var(--rani)}
@@ -162,7 +162,7 @@ const DATA = {
   ],
   story: "", photos: [], notes: [],
   rsvp: { whatsapp: "", by: "" },
-  music: "",
+  music: "https://raw.githubusercontent.com/Aryakhalas762/wedding/main/music.mp3",
   closing: "With love, the Dairywala & Khalas families", hashtag: "#K&A",
   words: { and: "and", blessings: "With the blessings of", open: "Scroll or tap Next › to open", countdown: "Until we say yes",
     days: "days", hours: "hours", minutes: "minutes", seconds: "seconds", functions: "The celebrations", dress: "Wear", story: "Our story", photos: "The two of us",
@@ -319,8 +319,18 @@ if (when) $("ics").onclick = () => {
 };
 if (form) $("rsvp").onsubmit = e => { e.preventDefault(); const yes = $("r-a").selectedIndex === 0;
   location.href = `https://wa.me/${phone}?text=` + encodeURIComponent(`${both}\n${$("r-name").value}: ${$("r-a").value}` + (yes ? `\n${W.guests}: ${$("r-n").value}` : "")); };
-if (DATA.music) { const au = new Audio(DATA.music), b = document.createElement("button"); au.loop = true; b.className = "song"; b.textContent = "♪"; b.setAttribute("aria-label", "Play or pause music");
-  b.onclick = () => au.paused ? au.play().then(() => b.textContent = "❚❚") : (au.pause(), b.textContent = "♪"); document.body.append(b); }
+if (DATA.music) {
+  const au = new Audio(DATA.music);
+  au.loop = true;
+  au.preload = "auto";
+  const startMusic = () => {
+    au.play().then(() => {
+      ["touchstart", "touchend", "click", "scroll", "keydown"].forEach(ev => removeEventListener(ev, startMusic));
+    }).catch(() => {});
+  };
+  startMusic();
+  ["touchstart", "touchend", "click", "scroll", "keydown"].forEach(ev => addEventListener(ev, startMusic, { passive: true }));
+}
 
 /* 5. Alternative navigation: Prev/Next stepper, Auto-Play tour, Chapter Menu & Top Skip pill */
 const stopPx = s => s.isSheet ? $("sheet").offsetTop : Math.round(s.yUnit * vh());
