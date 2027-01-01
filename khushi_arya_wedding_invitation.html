@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title></title>
+<title>Khushi &amp; Arya — Navigation Preview</title>
 <meta name="description" content="Wedding invitation for Khushi & Arya">
 <meta property="og:title" content="Khushi & Arya">
 <meta property="og:description" content="Open the doors">
@@ -33,18 +33,18 @@ body{font:17px/1.55 Marcellus,"Tiro Devanagari Hindi",Georgia,serif;color:var(--
 .night .fn{color:#ffd894}
 .small{font-size:clamp(15px,calc(var(--t)*.042),18px);text-wrap:balance}.bless .big{font-size:clamp(20px,calc(var(--t)*.055),28px)}.bless p{max-width:270px;margin-inline:auto}.bless .gap{margin-top:9px}.gap{margin-top:12px}
 .two .fn{font-size:clamp(38px,calc(var(--t)*.11),60px)}
-.hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 13svh);text-align:center}
-.hint span{display:inline-block;padding:10px 22px;border-radius:99px;background:rgba(255,246,230,.93);color:var(--rani);box-shadow:0 6px 24px rgba(75,18,48,.22)}
-.hint i{display:block;width:1px;height:34px;margin:10px auto 0;background:var(--rani);transform-origin:top;animation:drip 1.8s infinite}
+.hint{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 66px);text-align:center;pointer-events:none}
+.hint span{display:inline-block;padding:8px 18px;border-radius:99px;background:rgba(255,246,230,.92);border:1px solid rgba(168,116,42,.3);color:var(--rani);box-shadow:0 6px 20px rgba(75,18,48,.16);font-size:13.5px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hint i{display:block;width:1px;height:18px;margin:6px auto 0;background:var(--rani);transform-origin:top;animation:drip 1.8s infinite}
 @keyframes drip{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
 .load{position:fixed;inset:0;z-index:9;display:grid;place-content:center;justify-items:center;gap:18px;background:var(--ivory);transition:opacity .9s,visibility .9s}
 .load.done{opacity:0;visibility:hidden}
 .load b{font:400 64px/1 "Imperial Script",cursive;color:var(--rani)}
 .load u{display:block;width:150px;height:2px;background:#e7d2b4}.load s{display:block;height:100%;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
-.song{position:fixed;z-index:5;right:max(16px,calc(50vw - var(--w)/2 + 16px));bottom:calc(env(safe-area-inset-bottom) + 18px);width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,246,230,.93);color:var(--rani);font-size:20px;box-shadow:0 4px 18px rgba(75,18,48,.25)}
+.song{position:fixed;z-index:6;right:max(14px,calc(50vw - var(--w)/2 + 14px));top:calc(env(safe-area-inset-top) + 16px);width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,246,230,.93);color:var(--rani);font-size:18px;box-shadow:0 4px 18px rgba(75,18,48,.25);cursor:pointer}
 .sheet{position:relative;z-index:2;width:var(--w);margin:0 auto;text-align:center}
 .arch{display:block;width:100%;margin-bottom:-1px}
-.paper{background:var(--ivory);padding:8px 24px 72px}
+.paper{background:var(--ivory);padding:8px 24px 104px}
 .paper section{padding:44px 0 8px}
 h2{font:400 clamp(44px,calc(var(--w)*.13),68px)/1.05 "Imperial Script","Rozha One",cursive;color:var(--rani);margin-bottom:14px}
 .toran{display:block;width:100%;height:46px;margin:34px 0 0}.paper .toran{width:calc(100% + 48px);margin-inline:-24px}
@@ -62,21 +62,81 @@ ul{padding:0}
 .photos img:only-child{margin-inline:auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;margin:14px 4px 0;border:0;border-radius:99px;background:var(--rani);color:#fff6e6;font:inherit;text-decoration:none;cursor:pointer}
 .btn.line{background:none;color:var(--rani);box-shadow:inset 0 0 0 1.5px var(--rani)}
-.btn:focus-visible,.song:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+.btn:focus-visible,.song:focus-visible,input:focus-visible,select:focus-visible,.nav-dock button:focus-visible,.chapter-menu button:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
 form{display:grid;gap:12px;text-align:left}
 label{display:grid;gap:4px;font-size:16px}
 input,select{width:100%;min-height:52px;padding:10px 16px;font:inherit;color:inherit;background:#fffaf1;border:1px solid #d9bd94;border-radius:14px;appearance:none}
 form .btn{margin:6px 0 0}
-.end{background:var(--rani);color:#ffe9cf;padding:60px 26px calc(env(safe-area-inset-bottom) + 72px)}
+.end{background:var(--rani);color:#ffe9cf;padding:60px 26px calc(env(safe-area-inset-bottom) + 110px)}
 .end .names,.end .and{color:#ffd894}.end p{text-wrap:balance}
+
+/* ===== Alternative Navigation UI (Preview) ===== */
+.progress-top{position:fixed;top:0;left:50%;width:var(--w);height:3px;transform:translateX(-50%);z-index:7;background:rgba(143,20,80,.14);pointer-events:none}
+.progress-top i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--rani));transition:width .12s linear}
+
+.skip-pill{position:fixed;top:calc(env(safe-area-inset-top) + 14px);left:max(14px,calc(50vw - var(--w)/2 + 14px));z-index:6;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:1px solid rgba(168,116,42,.35);border-radius:99px;background:rgba(255,246,230,.92);color:var(--rani);font:13px/1 Marcellus,Georgia,serif;box-shadow:0 4px 16px rgba(75,18,48,.18);cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .15s,background .2s}
+.skip-pill:hover{background:#fffaf1;transform:translateY(-1px)}
+
+.nav-wrap{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateX(-50%);width:min(calc(var(--w) - 24px),400px);z-index:7;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+.nav-dock{pointer-events:auto;width:100%;display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:4px;padding:6px;border-radius:99px;background:rgba(255,246,230,.95);border:1px solid rgba(168,116,42,.32);box-shadow:0 10px 30px rgba(75,18,48,.24);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav-btn{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 12px;border:0;border-radius:99px;background:transparent;color:var(--rani);font:14px/1 Marcellus,Georgia,serif;cursor:pointer;white-space:nowrap;transition:background .18s,color .18s,opacity .18s}
+.nav-btn:hover:not(:disabled){background:rgba(143,20,80,.09)}
+.nav-btn:disabled{opacity:.32;cursor:not-allowed}
+.nav-btn.primary{background:var(--rani);color:#fff6e6;padding:0 15px}
+.nav-btn.primary:hover:not(:disabled){background:#761042}
+.nav-btn.play{width:40px;padding:0;background:rgba(168,116,42,.16);color:var(--wine);font-size:13px}
+.nav-btn.play.is-playing{background:var(--gold);color:#fffaf1}
+.nav-center{height:40px;border:0;border-radius:99px;background:transparent;color:var(--wine);font:13px/1.15 Marcellus,Georgia,serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0 6px;overflow:hidden}
+.nav-center:hover{background:rgba(143,20,80,.06)}
+.nav-center b{font-weight:400;color:var(--rani);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.nav-center small{font-size:11px;color:var(--gold);letter-spacing:.03em}
+
+.dots-row{pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:6px;padding:4px 10px;border-radius:99px;background:rgba(44,20,38,.36);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:rgba(255,246,230,.55);cursor:pointer;transition:width .25s,background .25s,border-radius .25s}
+.dot.active{width:20px;border-radius:99px;background:#ffd894}
+
+.chapter-menu{pointer-events:auto;width:100%;max-height:52svh;overflow-y:auto;background:rgba(251,241,226,.98);border:1px solid rgba(168,116,42,.38);border-radius:20px;padding:10px;box-shadow:0 16px 40px rgba(75,18,48,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:none;flex-direction:column;gap:4px}
+.chapter-menu.open{display:flex}
+.chapter-menu header{display:flex;align-items:center;justify-content:space-between;padding:4px 10px 8px;border-bottom:1px solid rgba(168,116,42,.22);margin-bottom:4px;font-size:13px;color:var(--gold);letter-spacing:.04em}
+.chapter-menu button{width:100%;display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:8px;text-align:left;padding:10px 12px;border:0;border-radius:12px;background:transparent;color:var(--wine);font:15px/1.2 Marcellus,Georgia,serif;cursor:pointer}
+.chapter-menu button:hover{background:rgba(143,20,80,.08)}
+.chapter-menu button.active{background:var(--rani);color:#fff6e6}
+.chapter-menu button.active small{color:#ffd894}
+.chapter-menu .idx{font-size:12px;opacity:.7;font-variant-numeric:tabular-nums}
+.chapter-menu small{font-size:12px;color:var(--gold)}
+
+.toast{position:fixed;top:calc(env(safe-area-inset-top) + 64px);left:50%;transform:translateX(-50%);z-index:8;padding:7px 14px;border-radius:99px;background:rgba(75,18,48,.88);color:#fff6e6;font-size:13px;pointer-events:none;opacity:0;transition:opacity .25s;white-space:nowrap}
+.toast.show{opacity:1}
+
 @media(prefers-reduced-motion:reduce){.hint i{animation:none}}
 </style>
 </head>
 <body>
 <div class="load" id="load"><b id="mono"></b><u><s id="bar"></s></u></div>
+<div class="progress-top" aria-hidden="true"><i id="prog"></i></div>
+<button class="skip-pill" id="skipBtn" type="button">All Events ↓</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <div class="stage" id="stage"><video id="film" muted playsinline preload="auto" aria-hidden="true"></video><canvas id="petals" aria-hidden="true"></canvas></div>
 <div id="track"></div>
 <main class="sheet" id="sheet"></main>
+
+<nav class="nav-wrap" aria-label="Invitation navigation">
+  <div class="chapter-menu" id="chapterMenu" role="menu">
+    <header><span>JUMP TO A CHAPTER</span><button type="button" id="closeMenu" style="width:auto;padding:2px 8px;font-size:14px">✕</button></header>
+    <div id="chapterList"></div>
+  </div>
+  <div class="dots-row" id="dotsRow" aria-hidden="true"></div>
+  <div class="nav-dock">
+    <button class="nav-btn" id="prevBtn" type="button" aria-label="Previous chapter">‹ Prev</button>
+    <button class="nav-btn play" id="playBtn" type="button" aria-label="Auto-play invitation" title="Auto-play">▶</button>
+    <button class="nav-center" id="menuBtn" type="button" aria-expanded="false" aria-controls="chapterMenu">
+      <b id="curTitle">Welcome</b>
+      <small id="curCount">1 / 8 · Menu ▾</small>
+    </button>
+    <button class="nav-btn primary" id="nextBtn" type="button" aria-label="Next chapter">Next ›</button>
+  </div>
+</nav>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
@@ -93,18 +153,18 @@ const DATA = {
   weddingTitle: "Shubh Vivah", weddingNote: "Bhojan Samarambh 12:00 pm, Hast Melap 3:00 pm",
   venue: { name: "Shree Surti Modh Vanik Samast Panch Ni Vadi", address: "Beside SIMS Hospital, Surat", maps: "" },
   functions: [
-    { name: "Ganesh Sthapna",   date: "2027-02-07", time: "10:00", place: "29, Swaminarayan Ni Vadi, Dudhnathpura Road, Surat", dress: "", scene: "day" },
-    { name: "Mandap Muhurat",   date: "2027-02-07", time: "10:30", place: "29, Swaminarayan Ni Vadi, Dudhnathpura Road, Surat", dress: "", scene: "day" },
-    { name: "Grah Shanti",      date: "2027-02-07", time: "11:00", place: "29, Swaminarayan Ni Vadi, Dudhnathpura Road, Surat", dress: "", scene: "day" },
-    { name: "Mameru",           date: "2027-02-07", time: "12:00", place: "29, Swaminarayan Ni Vadi, Dudhnathpura Road, Surat", dress: "", scene: "day" },
-    { name: "Raas Garba",       date: "2027-02-07", time: "20:00", place: "29, Swaminarayan Ni Vadi, Dudhnathpura Road, Surat", dress: "", scene: "night" },
+    { name: "Ganesh Sthapna",   date: "2027-02-07", time: "10:00", place: "29, Swaminarayan Ni Vadi, Rudhnathpura Road,Surat", dress: "", scene: "day" },
+    { name: "Mandap Muhurat",   date: "2027-02-07", time: "10:30", place: "29, Swaminarayan Ni Vadi, Rudhnathpura Road,Surat", dress: "", scene: "day" },
+    { name: "Grah Shanti",      date: "2027-02-07", time: "11:00", place: "29, Swaminarayan Ni Vadi, Rudhnathpura Road,Surat", dress: "", scene: "day" },
+    { name: "Mameru",           date: "2027-02-07", time: "12:00", place: "29, Swaminarayan Ni Vadi, Rudhnathpura Road,Surat", dress: "", scene: "day" },
+    { name: "Raas Garba",       date: "2027-02-07", time: "20:00", place: "29, Swaminarayan Ni Vadi, Rudhnathpura Road,Surat", dress: "", scene: "night" },
     { name: "Bhojan Samarambh", date: "2027-02-08", time: "12:00", place: "Shree Surti Modh Vanik Samast Panch Ni Vadi, Surat", dress: "", scene: "day" }
   ],
   story: "", photos: [], notes: [],
   rsvp: { whatsapp: "", by: "" },
   music: "",
   closing: "With love, the Dairywala & Khalas families", hashtag: "#K&A",
-  words: { and: "and", blessings: "With the blessings of", open: "Scroll to open the doors", countdown: "Until we say yes",
+  words: { and: "and", blessings: "With the blessings of", open: "Scroll or tap Next › to open", countdown: "Until we say yes",
     days: "days", hours: "hours", minutes: "minutes", seconds: "seconds", functions: "The celebrations", dress: "Wear", story: "Our story", photos: "The two of us",
     venue: "Where", directions: "Get directions", calendar: "Add to calendar", notes: "Good to know", rsvp: "Will you come?", rsvpBy: "Please reply by",
     yourName: "Your name", answer: "Your answer", guests: "How many of you", yes: "Yes, we will be there", no: "Sorry, we can't make it", send: "Send on WhatsApp", locale: "en-IN" }
@@ -115,7 +175,7 @@ const $ = id => document.getElementById(id), W = DATA.words;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
 const p = (cls, s) => s ? `<p class="${cls}">${esc(s)}</p>` : "";
 const day = (d, o) => new Date(d + "T12:00:00").toLocaleDateString(W.locale, o);
-const ord = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+const ord = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 100] || s[v] || s[0]); };
 const longDay = d => { if (!d) return ""; const dt = new Date(d + "T12:00:00"); return `${dt.toLocaleDateString(W.locale, { weekday: "long" })}, ${ord(dt.getDate())} ${dt.toLocaleDateString(W.locale, { month: "long" })}`; };
 const clock = t => t ? new Date("2000-01-01T" + t).toLocaleTimeString(W.locale, { hour: "numeric", minute: "2-digit" }) : "";
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -124,30 +184,39 @@ const order = f => (f.date || "9999") + (f.time || "");
 DATA.functions.sort((a, b) => order(a).localeCompare(order(b)));
 const nameCls = Math.max(A.name.length, B.name.length) > 9 ? "names long" : "names";
 const names = `<div class="${nameCls} write">${esc(A.name)}</div><span class="and">${esc(W.and)}</span><div class="${nameCls} write">${esc(B.name)}</div>`;
-document.title = "";
+document.title = `${A.name} & ${B.name} — Navigation Preview`;
 $("mono").textContent = `${[...A.name][0]} & ${[...B.name][0]}`;
 
 /* 1. cards: every scene of the film has a resting place [from, to] in seconds */
 const sceneOf = f => f.scene || (/reception|after ?party|vidaa?i|griha/i.test(f.name) ? "after"
   : /haldi|meh[ea]?n?di|pu?o?ja|poojan|tilak|chaak|mayra|bhaat|mandap|ganesh/i.test(f.name) || (f.time && f.time < "17:00") ? "day" : "night");
 const fnHtml = (f, n) => `<div class="fn write">${esc(f.name)}</div>` + p("big", longDay(f.date)) + p("small", [clock(f.time), f.place].filter(Boolean).join(", ")) + (n > 1 ? "" : p("small", f.dress && `${W.dress}: ${f.dress}`));
-const fnCards = s => { const l = DATA.functions.filter(f => sceneOf(f) === s), n = l.length > 4 ? 2 : 1, out = [];
-  for (let i = 0; i < l.length; i += n) out.push(l.slice(i, i + n).map(f => fnHtml(f, n)).join('<div class="gap"></div>')); return { list: out, two: n > 1 }; };
+const fnCards = s => {
+  const l = DATA.functions.filter(f => sceneOf(f) === s), n = l.length > 4 ? 2 : 1, out = [], labels = [], metas = [];
+  for (let i = 0; i < l.length; i += n) {
+    const chunk = l.slice(i, i + n);
+    out.push(chunk.map(f => fnHtml(f, n)).join('<div class="gap"></div>'));
+    labels.push(chunk.map(f => f.name).join(" & "));
+    metas.push(chunk[0].date ? day(chunk[0].date, { day: "numeric", month: "short" }) : "");
+  }
+  return { list: out, labels, metas, two: n > 1 };
+};
 const D = fnCards("day"), N = fnCards("night"), R = fnCards("after");
 const blessed = DATA.blessings.length ? p("small", W.blessings) + DATA.blessings.map(b => p("big gap", b)).join("") : "";
 const couple = (blessed ? "" : p("small", DATA.invite)) + (A.family ? `<div class="gap"></div>` + p("small", A.family) : "") + names + (B.family ? p("small", B.family) : "");
 const wedding = `<div class="fn write">${esc(DATA.weddingTitle)}</div>` + p("big", longDay(DATA.date)) + p("small", DATA.weddingNote || clock(DATA.time)) + p("small gap", DATA.venue.name);
 const SCENES = [
-  { at: [0, .25],       cards: [""] },
-  { at: [3.65, 3.95],   cards: [p("hi", DATA.shloka) + ""] },
-  { at: [6.9, 7.2],    cards: [blessed && `<div class="bless">${blessed}${p("small gap", DATA.invite)}</div>`, couple].filter(Boolean) },
-  { at: [10.17, 10.75], cards: D.list, two: D.two },
-  { at: [13.96, 15.3],  cards: N.list, two: N.two, night: 1 },
-  { at: [17.5, 17.6],   cards: [wedding, ...R.list], two: R.two, night: 1 }
+  { at: [0, .25],       cards: [""], labels: ["Open Doors"], metas: ["Start"] },
+  { at: [3.65, 3.95],   cards: [p("hi", DATA.shloka) + ""], labels: ["Shloka"], metas: ["Blessing"] },
+  { at: [6.9, 7.2],     cards: [blessed && `<div class="bless">${blessed}${p("small gap", DATA.invite)}</div>`, couple].filter(Boolean), labels: [blessed && "Blessings", `${A.name} & ${B.name}`].filter(Boolean), metas: [blessed && "", "Couple"].filter(Boolean) },
+  { at: [10.17, 10.75], cards: D.list, labels: D.labels, metas: D.metas, two: D.two },
+  { at: [13.96, 15.3],  cards: N.list, labels: N.labels, metas: N.metas, two: N.two, night: 1 },
+  { at: [17.5, 17.6],   cards: [wedding, ...R.list], labels: [DATA.weddingTitle, ...R.labels], metas: [DATA.date ? day(DATA.date, { day: "numeric", month: "short" }) : "", ...R.metas], two: R.two, night: 1 }
 ];
 const stage = $("stage"), film = { t: 0 }, HOLD = 78, PACE = 46;
 gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true });
 const tl = gsap.timeline({ defaults: { ease: "none" } });
+const stops = [];
 let y = 0, last = 0;
 stage.insertAdjacentHTML("beforeend", `<div class="hint" id="hint"><span>${esc(W.open)}</span><i></i></div>`);
 tl.to("#hint", { autoAlpha: 0, duration: 14 }, 4);
@@ -157,17 +226,24 @@ SCENES.forEach((s, i) => {
   last = s.at[0];
   const hold = i ? s.cards.length * HOLD : 18;
   if (s.cards.length) { tl.to(film, { t: s.at[1], duration: hold }, y); last = s.at[1]; }
-  if (i) s.cards.forEach((html, k) => {
-    const el = document.createElement("div"), at = y + k * HOLD, end = i === SCENES.length - 1 && k === s.cards.length - 1;
-    el.className = "card" + (s.night ? " night" : "") + (s.two ? " two" : ""); el.innerHTML = html; stage.append(el);
-    tl.set(el, { visibility: "visible" }, at - 16).fromTo(el, { opacity: 0 }, { opacity: 1, duration: 10 }, at - 16);
-    const kids = [...el.children];
-    tl.fromTo(kids, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 12, stagger: 2.5, ease: "power2.out" }, at - 14);
-    el.querySelectorAll(".write").forEach((n, j) => tl.fromTo(n, { clipPath: "inset(-20% 100% -20% 0%)" }, { clipPath: "inset(-20% -10% -20% 0%)", duration: 22, ease: "power1.inOut" }, at - 10 + j * 9));
-    if (!end) tl.to(el, { opacity: 0, y: -26, duration: 12 }, at + HOLD - 28).set(el, { visibility: "hidden" }, at + HOLD - 16);
-  });
+  if (!i) {
+    stops.push({ yUnit: 0, label: s.labels[0], meta: s.metas[0], isSheet: false });
+  } else {
+    s.cards.forEach((html, k) => {
+      const el = document.createElement("div"), at = y + k * HOLD, end = i === SCENES.length - 1 && k === s.cards.length - 1;
+      el.className = "card" + (s.night ? " night" : "") + (s.two ? " two" : ""); el.innerHTML = html; stage.append(el);
+      tl.set(el, { visibility: "visible" }, at - 16).fromTo(el, { opacity: 0 }, { opacity: 1, duration: 10 }, at - 16);
+      const kids = [...el.children];
+      tl.fromTo(kids, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 12, stagger: 2.5, ease: "power2.out" }, at - 14);
+      el.querySelectorAll(".write").forEach((n, j) => tl.fromTo(n, { clipPath: "inset(-20% 100% -20% 0%)" }, { clipPath: "inset(-20% -10% -20% 0%)", duration: 22, ease: "power1.inOut" }, at - 10 + j * 9));
+      if (!end) tl.to(el, { opacity: 0, y: -26, duration: 12 }, at + HOLD - 28).set(el, { visibility: "hidden" }, at + HOLD - 16);
+      stops.push({ yUnit: at + (end ? 32 : 24), label: s.labels[k] || `Scene ${stops.length}`, meta: s.metas[k] || "", isSheet: false });
+    });
+  }
   y += hold;
 });
+stops.push({ yUnit: y + 100, label: "All Events & Venue", meta: "Details", isSheet: true });
+
 const vh = () => stage.offsetHeight / 100;
 const size = () => $("track").style.height = (y + 100) * vh() + "px"; size();
 ScrollTrigger.create({ animation: tl, trigger: "#track", start: "top top", end: () => "+=" + y * vh(), scrub: calm ? true : .5 });
@@ -245,7 +321,146 @@ if (form) $("rsvp").onsubmit = e => { e.preventDefault(); const yes = $("r-a").s
   location.href = `https://wa.me/${phone}?text=` + encodeURIComponent(`${both}\n${$("r-name").value}: ${$("r-a").value}` + (yes ? `\n${W.guests}: ${$("r-n").value}` : "")); };
 if (DATA.music) { const au = new Audio(DATA.music), b = document.createElement("button"); au.loop = true; b.className = "song"; b.textContent = "♪"; b.setAttribute("aria-label", "Play or pause music");
   b.onclick = () => au.paused ? au.play().then(() => b.textContent = "❚❚") : (au.pause(), b.textContent = "♪"); document.body.append(b); }
-document.fonts?.ready.then(() => ScrollTrigger.refresh());
+
+/* 5. Alternative navigation: Prev/Next stepper, Auto-Play tour, Chapter Menu & Top Skip pill */
+const stopPx = s => s.isSheet ? $("sheet").offsetTop : Math.round(s.yUnit * vh());
+let curIdx = 0, autoTimer = null, isPlaying = false, animRaf = null, userScrollLock = false, toastTimer = null;
+
+const toast = msg => {
+  const el = $("toast"); el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+};
+
+// Build dots and chapter menu items
+const dotsRow = $("dotsRow"), chapterList = $("chapterList");
+stops.forEach((s, i) => {
+  const d = document.createElement("button");
+  d.type = "button"; d.className = "dot"; d.title = s.label; d.setAttribute("aria-label", s.label);
+  d.onclick = () => { stopAuto(); goTo(i); };
+  dotsRow.append(d);
+
+  const b = document.createElement("button");
+  b.type = "button"; b.setAttribute("role", "menuitem");
+  b.innerHTML = `<span class="idx">${i + 1}</span><span>${esc(s.label)}</span><small>${esc(s.meta)}</small>`;
+  b.onclick = () => { toggleMenu(false); stopAuto(); goTo(i); };
+  chapterList.append(b);
+});
+
+const toggleMenu = force => {
+  const menu = $("chapterMenu"), isOpen = typeof force === "boolean" ? force : !menu.classList.contains("open");
+  menu.classList.toggle("open", isOpen);
+  $("menuBtn").setAttribute("aria-expanded", String(isOpen));
+};
+
+const updateUI = () => {
+  const pos = scrollY, maxScroll = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  $("prog").style.width = Math.min(100, Math.max(0, (pos / maxScroll) * 100)).toFixed(2) + "%";
+
+  // Find nearest active stop
+  let best = 0, bestDist = Infinity;
+  stops.forEach((s, i) => {
+    const dist = Math.abs(pos - stopPx(s));
+    if (dist < bestDist) { bestDist = dist; best = i; }
+  });
+  curIdx = best;
+  const st = stops[curIdx];
+  $("curTitle").textContent = st.label;
+  $("curCount").textContent = `${curIdx + 1} / ${stops.length} · Menu ▾`;
+  $("prevBtn").disabled = curIdx <= 0;
+  $("nextBtn").disabled = curIdx >= stops.length - 1;
+  $("skipBtn").textContent = st.isSheet ? "↑ Back to Top" : "All Events ↓";
+
+  [...dotsRow.children].forEach((d, i) => d.classList.toggle("active", i === curIdx));
+  [...chapterList.children].forEach((b, i) => b.classList.toggle("active", i === curIdx));
+};
+
+const cancelAnim = () => { if (animRaf) { cancelAnimationFrame(animRaf); animRaf = null; } };
+
+const smoothScrollTo = (target, duration = 1200, onDone) => {
+  cancelAnim();
+  const start = scrollY, delta = target - start;
+  if (Math.abs(delta) < 2) { onDone?.(); return; }
+  const t0 = performance.now();
+  const ease = p => p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+  const step = now => {
+    const p = Math.min(1, (now - t0) / duration);
+    userScrollLock = true;
+    scrollTo(0, start + delta * ease(p));
+    userScrollLock = false;
+    if (p < 1) animRaf = requestAnimationFrame(step);
+    else { animRaf = null; onDone?.(); }
+  };
+  animRaf = requestAnimationFrame(step);
+};
+
+const goTo = (idx, dur) => {
+  const clamped = Math.max(0, Math.min(stops.length - 1, idx));
+  const target = stopPx(stops[clamped]);
+  const dist = Math.abs(target - scrollY);
+  const autoDur = dur ?? Math.min(2200, Math.max(700, dist * .55));
+  smoothScrollTo(target, calm ? 0 : autoDur, updateUI);
+};
+
+const stopAuto = (silent = false) => {
+  if (!isPlaying) return;
+  isPlaying = false; clearTimeout(autoTimer); cancelAnim();
+  $("playBtn").textContent = "▶"; $("playBtn").classList.remove("is-playing");
+  $("playBtn").setAttribute("aria-label", "Auto-play invitation");
+  if (!silent) toast("Auto-play paused");
+};
+
+const advanceAuto = () => {
+  if (!isPlaying) return;
+  if (curIdx >= stops.length - 1) { stopAuto(true); toast("You've reached the end"); return; }
+  const next = curIdx + 1;
+  smoothScrollTo(stopPx(stops[next]), stops[next].isSheet ? 1800 : 2100, () => {
+    updateUI();
+    if (isPlaying && !stops[next].isSheet) autoTimer = setTimeout(advanceAuto, 2600);
+    else if (stops[next].isSheet) stopAuto(true);
+  });
+};
+
+const toggleAuto = () => {
+  toggleMenu(false);
+  if (isPlaying) { stopAuto(); return; }
+  if (curIdx >= stops.length - 1) goTo(0, 600);
+  isPlaying = true;
+  $("playBtn").textContent = "❚❚"; $("playBtn").classList.add("is-playing");
+  $("playBtn").setAttribute("aria-label", "Pause auto-play");
+  toast("Auto-playing invitation…");
+  autoTimer = setTimeout(advanceAuto, 700);
+};
+
+$("prevBtn").onclick = () => { toggleMenu(false); stopAuto(true); goTo(curIdx - 1); };
+$("nextBtn").onclick = () => { toggleMenu(false); stopAuto(true); goTo(curIdx + 1); };
+$("playBtn").onclick = toggleAuto;
+$("menuBtn").onclick = () => toggleMenu();
+$("closeMenu").onclick = () => toggleMenu(false);
+$("skipBtn").onclick = () => { toggleMenu(false); stopAuto(true); goTo(stops[curIdx].isSheet ? 0 : stops.length - 1); };
+
+// Pause auto-play if the user manually scrolls or drags
+["wheel", "touchstart"].forEach(ev => addEventListener(ev, () => {
+  if (isPlaying) stopAuto();
+  cancelAnim();
+}, { passive: true }));
+
+// Close chapter menu when clicking outside
+document.addEventListener("click", e => {
+  if (!e.target.closest(".nav-wrap")) toggleMenu(false);
+});
+
+// Keyboard shortcuts
+addEventListener("keydown", e => {
+  if (/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return;
+  if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); stopAuto(true); goTo(curIdx + 1); }
+  else if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); stopAuto(true); goTo(curIdx - 1); }
+  else if (e.key === "Escape") toggleMenu(false);
+});
+
+addEventListener("scroll", updateUI, { passive: true });
+addEventListener("resize", updateUI);
+updateUI();
+document.fonts?.ready.then(() => { ScrollTrigger.refresh(); updateUI(); });
 }
 </script>
 </body>
